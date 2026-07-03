@@ -2,7 +2,7 @@
 
 **Last updated: June 2026**
 
-This Privacy Policy governs your use of the mobile application **Educational Games for Kids** developed by **Maryam Peer** (Bundle ID: **com.neurolandgame.farsigames**).
+This Privacy Policy governs your use of the mobile application **Educational Games for Kids** developed by **Maryam Peer** (Bundle ID: **com.neurolandgame.farsigames**). 
 
 The Application is designed for children and families. We are committed to protecting children's privacy and complying with applicable privacy laws, including the Children's Online Privacy Protection Act (COPPA) and Google Play Families Policy Requirements.
 
